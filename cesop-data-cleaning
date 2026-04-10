@@ -1,0 +1,25 @@
+# CESOP — Reestruturação do Banco de Dados de Opinião Pública
+
+## Contexto
+O CESOP/UNICAMP mantém um dos maiores acervos de pesquisas
+sociais do Brasil. O banco apresentava inconsistências e
+dificultava o acesso por pesquisadores.
+
+## Objetivo
+Limpar, validar e reestruturar os microdados para garantir
+integridade e facilitar consultas via SQL.
+
+## Ferramentas
+Python · Pandas · SQL · PostgreSQL
+
+## O que foi feito
+- Validação e correção de 1.500+ registros
+- Data cleaning: remoção de duplicatas, padronização de campos
+- Modelagem relacional para otimizar consultas
+
+## Resultado
+Banco acessível e confiável para uso acadêmico contínuo.
+
+## Arquivos
+- notebook_cleaning.ipynb — processo de limpeza
+- queries.sql — estrutura do banco relacional
