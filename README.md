@@ -8,7 +8,7 @@ SQL · Python · Pandas · Power BI · Google Analytics · SAP CRM · HubSpot ·
 ## Projetos
 - [CESOP Data Cleaning](link) — Limpeza de banco de dados UNICAMP
 - [Campanha Analytics](link) — KPIs multicanal Imovision
-- [Segmentação CRM](link) — SQL para B2B no SAP CRM
+- [Segmentação CRM](link) — SQL para B2C no SAP CRM
 
 ## Contato
-[LinkedIn](seu-link) · paganojulia021@gmail.com
+[LinkedIn](www.linkedin.com/in/julia-pagano) · paganojulia021@gmail.com
